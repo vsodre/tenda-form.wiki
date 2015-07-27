@@ -8,6 +8,7 @@ O Tenda Form depende que seu sistema tenha instalado os seguintes pacotes:
 * MongoDB
 
 No Ubuntu essas dependências são sanadas com o seguinte comando
+
     sudo apt-get install php5 apache2 mongodb libapache2-mod-php5 php5-mongo git
 
 ### Baixando o Composer
