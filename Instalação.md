@@ -14,7 +14,7 @@ No Ubuntu essas dependências são sanadas com o seguinte comando
 
 Antes de baixar o Tenda Form, precisamos do [Composer](https://getcomposer.org) para que possamos instalar seus pacotes. Você pode ter todas as informações sobre instalação na página de [Download](https://getcomposer.org/download). Mas vamos agilizar logo este tutorial com o seguinte comando:
 
-    curl -sS https://getcomposer.org/installer | php
+    curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin -- --filename=composer
 
 ## Instalando o tenda Form
 
@@ -24,7 +24,7 @@ Após sucesso no passo anterior, vamos instalar nosso programa. No terminal, bai
 
 Concluído o download, use o [Composer](https://getcomposer.org) para instalar os módulos do Tenda Form:
 
-    composer install tenda-form
+    composer install -d tenda-form/
 
 Por fim, use o instalador do programa para configura-lo:
 
